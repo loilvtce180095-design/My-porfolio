@@ -3,142 +3,249 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Cá Nhân</title>
+    <title>Lê Võ Thành Lợi | Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
-    <!-- Header -->
-    <header>
-        <nav>
-            <div class="logo">LOI.</div>
+<header>
+    <div class="logo">LOI.</div>
 
-            <ul class="menu">
-                <li><a href="#home">Trang Chủ</a></li>
-                <li><a href="#about">Giới Thiệu</a></li>
-                <li><a href="#skills">Kỹ Năng</a></li>
-                <li><a href="#projects">Dự Án</a></li>
-                <li><a href="#contact">Liên Hệ</a></li>
-            </ul>
-        </nav>
-    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">Trang Chủ</a></li>
+            <li><a href="#about">Giới Thiệu</a></li>
+            <li><a href="#skills">Kỹ Năng</a></li>
+            <li><a href="#portfolio">Dự Án</a></li>
+            <li><a href="#contact">Liên Hệ</a></li>
+        </ul>
+    </nav>
 
-    <!-- Hero -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Xin Chào, Tôi Là</h1>
-            <h2>Le Vo Thanh Loi</h2>
-            <p>Graphic Designer | UI Designer | Creative Thinker</p>
+    <div class="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+</header>
 
-            <a href="#projects" class="btn">
-                Xem Dự Án
-            </a>
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <span>Xin chào, tôi là</span>
+
+        <h1>Lê Võ Thành Lợi</h1>
+
+        <h2>Graphic Designer & UI/UX Designer</h2>
+
+        <p>
+            Đam mê thiết kế đồ họa, xây dựng thương hiệu
+            và sáng tạo trải nghiệm thị giác ấn tượng.
+        </p>
+
+        <div class="hero-btn">
+            <a href="#portfolio" class="btn">Xem Dự Án</a>
+            <a href="#contact" class="btn-outline">Liên Hệ</a>
         </div>
-    </section>
 
-    <!-- About -->
-    <section id="about" class="about">
+    </div>
+
+    <div class="hero-image">
+        <img src="IMG!!.jpg" alt="">
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="section-title">
         <h2>Giới Thiệu</h2>
+    </div>
 
-        <div class="about-container">
+    <div class="about-container">
 
-            <div class="about-img">
-                <img src="IMG!!.jpg" alt="">
-            </div>
+        <div class="about-image">
+            <img src="images/avatar.jpg" alt="">
+        </div>
 
-            <div class="about-text">
-                <p>
-                    Tôi là sinh viên ngành Thiết kế Đồ họa với niềm đam mê
-                    sáng tạo, xây dựng nhận diện thương hiệu và thiết kế giao diện.
-                </p>
+        <div class="about-content">
 
-                <p>
-                    Mục tiêu của tôi là phát triển kỹ năng chuyên môn và trở thành
-                    một nhà thiết kế chuyên nghiệp trong tương lai.
-                </p>
+            <h3>Lê Võ Thành Lợi</h3>
+
+            <p>
+                Tôi là sinh viên ngành Thiết kế Đồ họa với niềm đam mê
+                sáng tạo hình ảnh, thiết kế thương hiệu và UI/UX.
+            </p>
+
+            <p>
+                Tôi yêu thích những thiết kế mang tính kể chuyện,
+                sử dụng hình ảnh và bố cục để truyền tải thông điệp
+                một cách hiệu quả và ấn tượng.
+            </p>
+
+            <p>
+                Hiện tại tôi đang tìm kiếm cơ hội thực tập để phát triển
+                kỹ năng chuyên môn và tích lũy kinh nghiệm thực tế.
+            </p>
+
+            <div class="about-info">
+
+                <div class="info-box">
+                    <h4>20+</h4>
+                    <p>Dự án học tập</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>3+</h4>
+                    <p>Năm học thiết kế</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>100%</h4>
+                    <p>Đam mê sáng tạo</p>
+                </div>
+
             </div>
 
         </div>
-    </section>
 
-    <!-- Skills -->
-    <section id="skills" class="skills">
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <div class="section-title">
         <h2>Kỹ Năng</h2>
+    </div>
 
-        <div class="skill-box">
+    <div class="skill-item">
+        <span>Adobe Photoshop</span>
+        <div class="bar"><div class="progress ps"></div></div>
+    </div>
 
-            <div class="card">
-                <i class="fa-brands fa-figma"></i>
-                <h3>Figma</h3>
-            </div>
+    <div class="skill-item">
+        <span>Adobe Illustrator</span>
+        <div class="bar"><div class="progress ai"></div></div>
+    </div>
 
-            <div class="card">
-                <i class="fa-solid fa-pen-ruler"></i>
-                <h3>Photoshop</h3>
-            </div>
+    <div class="skill-item">
+        <span>Figma</span>
+        <div class="bar"><div class="progress figma"></div></div>
+    </div>
 
-            <div class="card">
-                <i class="fa-solid fa-palette"></i>
-                <h3>Illustrator</h3>
-            </div>
+    <div class="skill-item">
+        <span>HTML & CSS</span>
+        <div class="bar"><div class="progress html"></div></div>
+    </div>
 
-            <div class="card">
-                <i class="fa-solid fa-code"></i>
-                <h3>HTML/CSS</h3>
-            </div>
+</section>
 
-        </div>
-    </section>
+<!-- PORTFOLIO -->
 
-    <!-- Projects -->
-    <section id="projects" class="projects">
+<section id="portfolio">
+
+    <div class="section-title">
         <h2>Dự Án Nổi Bật</h2>
+    </div>
 
-        <div class="project-grid">
+    <div class="portfolio-grid">
 
-            <div class="project-card">
-                <img src="https://picsum.photos/500/300?1">
-                <h3>Brand Identity</h3>
-                <p>Thiết kế nhận diện thương hiệu.</p>
+        <div class="card">
+            <img src="Nhom3_GD1909_A2_page-0001.jpg">
+            <div class="overlay">
+                <h3>Logo Design</h3>
             </div>
-
-            <div class="project-card">
-                <img src="https://picsum.photos/500/300?2">
-                <h3>UI Design</h3>
-                <p>Thiết kế giao diện website.</p>
-            </div>
-
-            <div class="project-card">
-                <img src="https://picsum.photos/500/300?3">
-                <h3>Poster Design</h3>
-                <p>Thiết kế poster quảng cáo.</p>
-            </div>
-
         </div>
-    </section>
 
-    <!-- Contact -->
-    <section id="contact" class="contact">
+        <div class="card">
+            <img src="TPG302.png">
+            <div class="overlay">
+                <h3>Poster Design</h3>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="poster nhóm HDPE.png">
+            <div class="overlay">
+                <h3>Brand Identity</h3>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="poster giày.png">
+            <div class="overlay">
+                <h3>Social Media</h3>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="poster quán ăn.png">
+            <div class="overlay">
+                <h3>UI Design</h3>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="menu.png">
+            <div class="overlay">
+                <h3>Website Design</h3>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="section-title">
         <h2>Liên Hệ</h2>
+    </div>
 
-        <form>
-            <input type="text" placeholder="Họ và tên">
-            <input type="email" placeholder="Email">
-            <textarea placeholder="Tin nhắn"></textarea>
+    <form>
 
-            <button type="submit">
-                Gửi Tin Nhắn
-            </button>
-        </form>
-    </section>
+        <input type="text" placeholder="Họ và tên">
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Portfolio | Le Vo Thanh Loi</p>
-    </footer>
+        <input type="email" placeholder="Email">
 
-    <script src="script.js"></script>
+        <textarea placeholder="Nội dung"></textarea>
+
+        <button type="submit">
+            Gửi Tin Nhắn
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+
+    <h3>Lê Võ Thành Lợi</h3>
+
+    <p>Graphic Designer & UI/UX Designer</p>
+
+    <div class="social">
+
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-behance"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>

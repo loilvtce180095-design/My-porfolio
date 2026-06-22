@@ -1,20 +1,19 @@
-// Hiệu ứng xuất hiện khi cuộn
+const menuBtn = document.querySelector('.menu-btn');
+const nav = document.querySelector('nav');
 
-const cards = document.querySelectorAll(
-'.card, .project-card, .about-container'
-);
+menuBtn.addEventListener('click', () => {
+    nav.classList.toggle('active');
+});
 
 window.addEventListener('scroll', () => {
 
-    cards.forEach(item => {
+    const header = document.querySelector('header');
 
-        const position = item.getBoundingClientRect().top;
-        const screen = window.innerHeight;
-
-        if(position < screen - 100){
-            item.classList.add('show');
-        }
-
-    });
+    if(window.scrollY > 50){
+        header.style.background = "rgba(2,6,23,.95)";
+    }
+    else{
+        header.style.background = "rgba(15,23,42,.8)";
+    }
 
 });
